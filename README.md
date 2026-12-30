@@ -12,7 +12,7 @@ Put in executor. Run:
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gaston1799/dino-lite/main/wip-lite.lua"))()
 ```
 
-Want it run by self every join? Put same line in executor `autoexec` folder. Only run in Toy Dinos. Other game, it do nothing.
+Run one time. After teleport (go in dungeon, go lobby) it run again by self. Only run in Toy Dinos. Other game, it do nothing.
 
 ## what bot do
 
